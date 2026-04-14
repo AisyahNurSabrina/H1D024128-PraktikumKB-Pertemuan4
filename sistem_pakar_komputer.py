@@ -204,13 +204,13 @@ def tanya_jawab() -> dict:
 
     total = len(semua_pertanyaan)
     print(f"\nSistem akan mengajukan {total} pertanyaan.")
-    print("Jawab dengan 'iya' atau 'tidak' (boleh disingkat 'i' atau 't').\n")
+    print("Jawab dengan 'iya' atau 'tidak' (boleh disingkat 'y' atau 't').\n")
     print("-" * 60)
 
     for i, pertanyaan in enumerate(semua_pertanyaan, 1):
         while True:
             jawab = input(f"[{i}/{total}] {pertanyaan}\n>> ").strip().lower()
-            if jawab in ("iya", "i", "ya", "y"):
+            if jawab in ("iya", "y"):
                 jawaban[pertanyaan] = True
                 break
             elif jawab in ("tidak", "t"):
@@ -284,7 +284,7 @@ def main():
 
         print("\nIngin melakukan diagnosa ulang? (iya/tidak)")
         ulang = input(">> ").strip().lower()
-        if ulang not in ("iya", "i", "ya", "y"):
+        if ulang not in ("iya", "y"):
             print("\nTerima kasih telah menggunakan Sistem Pakar Diagnosa Komputer.")
             print("Semoga komputer Anda segera pulih!\n")
             break
